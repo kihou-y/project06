@@ -1,3 +1,3 @@
 function showHello(){
-    alert('hello');
+    alert('Hello, KCG!');
 }
